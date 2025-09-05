@@ -1,0 +1,22 @@
+{
+ "action": "",
+ "creation": "2025-08-06 13:42:59.139754",
+ "description": "<h1>Data Import Instructions</h1>\n<h1>\u062a\u0639\u0644\u064a\u0645\u0627\u062a \u0631\u0641\u0639 \u0627\u0644\u0628\u064a\u0627\u0646\u0627\u062a</h1>\n<ol>\n  <li>You need to select the <strong>templates</strong> you need to update.</li>\n  (\u062a\u062d\u062a\u0627\u062c \u0625\u0644\u0649 \u0627\u062e\u062a\u064a\u0627\u0631 \u0627\u0644\u0642\u0648\u0627\u0644\u0628 \u0627\u0644\u062a\u064a \u062a\u062d\u062a\u0627\u062c \u0625\u0644\u0649 \u062a\u062d\u062f\u064a\u062b\u0647\u0627.)\n  <li>The top bar, click on the 3 dots (<strong>\u2026</strong>) and click on <strong>(Import)</strong>.</li>\n  (\u0641\u064a \u0634\u0631\u064a\u0637 \u0627\u0644\u0642\u0648\u0627\u0626\u0645 \u0627\u0644\u0639\u0644\u0648\u064a\u060c \u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u062b\u0644\u0627\u062b \u0646\u0642\u0627\u0637 (\u2026) \u062b\u0645 \u0627\u0646\u0642\u0631 \u0639\u0644\u0649 (\u0627\u0633\u062a\u064a\u0631\u0627\u062f).)\n  <li>From the top bar, click on <strong>(+ Add Data Import)</strong>.</li>\n  (\u0645\u0646 \u0634\u0631\u064a\u0637 \u0627\u0644\u0642\u0648\u0627\u0626\u0645 \u0627\u0644\u0639\u0644\u0648\u064a\u060c \u0627\u0646\u0642\u0631 \u0639\u0644\u0649 (+ \u0625\u0636\u0627\u0641\u0629 \u0627\u0633\u062a\u064a\u0631\u0627\u062f \u0628\u064a\u0627\u0646\u0627\u062a).)\n  <li>Select the <strong>Entity</strong> you need to update.</li>\n  (\u0627\u062e\u062a\u0631 \u0627\u0644\u0643\u064a\u0627\u0646 \u0627\u0644\u0630\u064a \u062a\u062d\u062a\u0627\u062c \u0625\u0644\u0649 \u062a\u062d\u062f\u064a\u062b\u0647.)\n  <li>Select the Import Type <strong>(Insert new record or update them)</strong> and click <strong>(Save)</strong> from the top bar.</li>\n  (\u0627\u062e\u062a\u0631 \u0646\u0648\u0639 \u0627\u0644\u0627\u0633\u062a\u064a\u0631\u0627\u062f (\u0625\u062f\u0631\u0627\u062c \u0633\u062c\u0644 \u062c\u062f\u064a\u062f \u0623\u0648 \u062a\u062d\u062f\u064a\u062b\u0647) \u0648\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 (\u062d\u0641\u0638) \u0645\u0646 \u0627\u0644\u0634\u0631\u064a\u0637 \u0627\u0644\u0639\u0644\u0648\u064a.)\n  <li>Click <strong>(Download Template)</strong> so you can Fill it up. After that, you can Click on <strong>(Attach)</strong>.</li>\n  (\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 (\u062a\u062d\u0645\u064a\u0644 \u0627\u0644\u0642\u0627\u0644\u0628) \u062d\u062a\u0649 \u062a\u062a\u0645\u0643\u0646 \u0645\u0646 \u062a\u0639\u0628\u0626\u062a\u0647. \u0628\u0639\u062f \u0630\u0644\u0643\u060c \u064a\u0645\u0643\u0646\u0643 \u0627\u0644\u0646\u0642\u0631 \u0639\u0644\u0649 (\u0625\u0631\u0641\u0627\u0642).)\n  <li>Select the template you have filled up from <strong>(My Device)</strong> and click <strong>(Upload)</strong>.</li>\n  (\u0627\u062e\u062a\u0631 \u0627\u0644\u0642\u0627\u0644\u0628 \u0627\u0644\u0630\u064a \u0645\u0644\u0623\u062a\u0647 \u0645\u0646 (\u062c\u0647\u0627\u0632\u064a) \u0648\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 (\u0631\u0641\u0639).)\n  <li>Click on <strong>(Start Import)</strong> from the top bar.</li>\n  (\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 (\u0628\u062f\u0621 \u0627\u0644\u0627\u0633\u062a\u064a\u0631\u0627\u062f) \u0645\u0646 \u0627\u0644\u0634\u0631\u064a\u0637 \u0627\u0644\u0639\u0644\u0648\u064a.)\n</ol>",
+ "docstatus": 0,
+ "doctype": "Onboarding Step",
+ "idx": 3,
+ "intro_video_url": "https://youtu.be/LF4Kj96BHDw",
+ "is_complete": 0,
+ "is_single": 0,
+ "is_skipped": 0,
+ "modified": "2025-09-03 14:17:18.822887",
+ "modified_by": "falzahrani@makkahhc.sa",
+ "name": "HHC Import",
+ "owner": "Administrator",
+ "path": "https://ey.wowdigital.sa/private/files/Recording_1.mp4",
+ "show_form_tour": 0,
+ "show_full_form": 0,
+ "title": "HHC Import",
+ "validate_action": 1,
+ "video_url": "https://player.mux.com/d8LKERB02uaB2o1ZPn6p6cgtuPSbW3MamckCJOsUKnag"
+}

@@ -1,0 +1,29 @@
+{
+ "allow_roles": [
+  {
+   "role": "HHC Onboarding User"
+  }
+ ],
+ "creation": "2025-08-06 13:07:57.539012",
+ "docstatus": 0,
+ "doctype": "Module Onboarding",
+ "documentation_url": "www.google.com",
+ "idx": 0,
+ "is_complete": 0,
+ "modified": "2025-08-06 13:07:57.539012",
+ "modified_by": "Administrator",
+ "module": "Ey",
+ "name": "Data Import",
+ "owner": "Administrator",
+ "steps": [
+  {
+   "step": "Data import"
+  },
+  {
+   "step": "Company Set Up"
+  }
+ ],
+ "subtitle": "Data Import",
+ "success_message": "You Are Good To Go",
+ "title": "Data Import"
+}

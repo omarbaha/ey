@@ -1,0 +1,52 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"OkVCCJaiun\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Dashboards</span>\",\"col\":12}},{\"id\":\"4g3nSrlJO9\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Dashboard\",\"col\":3}},{\"id\":\"I_9sPjce48\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Reports</b></span>\",\"col\":12}},{\"id\":\"sGsVT2IZbC\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Login Report\",\"col\":3}},{\"id\":\"fOOlXp2Ggy\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"User Upload Report\",\"col\":3}}]",
+ "creation": "2025-07-28 09:27:58.282517",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "chart",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Dashboards",
+ "links": [],
+ "modified": "2025-09-04 02:18:29.485609",
+ "modified_by": "Administrator",
+ "module": "Ey",
+ "name": "Dashboards",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 3.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Login Report",
+   "link_to": "Login Report",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Dashboard",
+   "link_to": "Dashboard",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "User Upload Report",
+   "link_to": "User Upload Report",
+   "type": "Report"
+  }
+ ],
+ "title": "Dashboards"
+}

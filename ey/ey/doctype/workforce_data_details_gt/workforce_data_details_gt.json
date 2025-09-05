@@ -1,0 +1,97 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-08-07 09:15:16.378351",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "admin",
+  "allied",
+  "consultant_doctor",
+  "nurse",
+  "pharmacists",
+  "pharmacists_fanni",
+  "registrar_doctor",
+  "resident_doctor",
+  "grand_total"
+ ],
+ "fields": [
+  {
+   "fieldname": "admin",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Admin",
+   "read_only": 1
+  },
+  {
+   "fieldname": "allied",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Allied",
+   "read_only": 1
+  },
+  {
+   "fieldname": "consultant_doctor",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Consultant Doctor",
+   "read_only": 1
+  },
+  {
+   "fieldname": "nurse",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Nurse",
+   "read_only": 1
+  },
+  {
+   "fieldname": "pharmacists",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Pharmacists",
+   "read_only": 1
+  },
+  {
+   "fieldname": "pharmacists_fanni",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Pharmacists Fanni",
+   "read_only": 1
+  },
+  {
+   "fieldname": "registrar_doctor",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Registrar Doctor",
+   "read_only": 1
+  },
+  {
+   "fieldname": "resident_doctor",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Resident Doctor",
+   "read_only": 1
+  },
+  {
+   "fieldname": "grand_total",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Grand Total",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-08-13 09:40:14.138870",
+ "modified_by": "Administrator",
+ "module": "Ey",
+ "name": "Workforce Data Details GT",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

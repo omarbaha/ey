@@ -1,0 +1,111 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-08-13 09:34:37.217331",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "data_file",
+  "auto_import",
+  "column_break_ogya",
+  "reference_type",
+  "remove_section",
+  "start_row_index",
+  "start_column_index",
+  "column_break_gvll",
+  "end_row_index",
+  "end_column_index",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "data_file",
+   "fieldtype": "Attach",
+   "in_list_view": 1,
+   "label": "Data File",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "auto_import",
+   "fieldtype": "Check",
+   "label": "Auto Import"
+  },
+  {
+   "fieldname": "remove_section",
+   "fieldtype": "Section Break",
+   "label": "Remove"
+  },
+  {
+   "fieldname": "column_break_gvll",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Data Cleaner",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_ogya",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "reference_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Reference Type",
+   "options": "DocType",
+   "reqd": 1
+  },
+  {
+   "fieldname": "start_row_index",
+   "fieldtype": "Int",
+   "label": "Start Row Index"
+  },
+  {
+   "fieldname": "end_row_index",
+   "fieldtype": "Int",
+   "label": "End Row Index"
+  },
+  {
+   "fieldname": "end_column_index",
+   "fieldtype": "Int",
+   "label": "End Column Index"
+  },
+  {
+   "fieldname": "start_column_index",
+   "fieldtype": "Int",
+   "label": "Start Column Index"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-08-13 12:57:36.918680",
+ "modified_by": "Administrator",
+ "module": "Ey",
+ "name": "Data Cleaner",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

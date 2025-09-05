@@ -1,0 +1,26 @@
+{
+ "allow_roles": [
+  {
+   "role": "HHC Onboarding User"
+  }
+ ],
+ "creation": "2025-08-06 13:49:34.195976",
+ "docstatus": 0,
+ "doctype": "Module Onboarding",
+ "documentation_url": "www.google.com",
+ "idx": 0,
+ "is_complete": 0,
+ "modified": "2025-09-03 14:19:40.298822",
+ "modified_by": "falmutairi17@moh.gov.sa",
+ "module": "Ey",
+ "name": "HHC Import",
+ "owner": "Administrator",
+ "steps": [
+  {
+   "step": "HHC Import"
+  }
+ ],
+ "subtitle": "HHC Import",
+ "success_message": "Done",
+ "title": "HHC Import"
+}
